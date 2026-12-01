@@ -1,2 +1,3 @@
-python-telegram-bot
-google-genai
+aiogram
+openai
+python-dotenv
