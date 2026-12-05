@@ -7,7 +7,7 @@ from google.genai import types
 
 
 TELEGRAM_TOKEN = "8985705257:AAFnZWpYCBE7LnX6AgiUAGxjWADPSSFBVlY"
-GEMINI_API_KEY = "AQ.Ab8RN6IpM4L6xMmHeoyZPVh2Xfu_Ci9KSYgiI5ftunPa_GSH5Q"
+GEMINI_API_KEY = "AQ.Ab8RN6IFyLIiKNccAO9bsh_8APzRIQJT-ly4fX-dYRtVrjbECw"
 
 
 MODEL = "gemini-2.5-flash"
